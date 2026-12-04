@@ -36,8 +36,14 @@ GenericEntity : "{FD0DE25AC213EC9E}Prefabs/Weapons/Rifles/MP5/Rifle_MP5K.et" {
      WeaponAimModifiers {
       RecoilWeaponAimModifier "{61D32A9C91D3BD28}" {
        TurnOffsetData RecoilData "{61D32A9C91D3BD2E}" {
-        "Curve Mins" -10 40 0
-        "Curve Maxs" 13 55 0
+        "Curve X" {
+         0 0.5 0.025 0.75 0.06 1 0.094 0.75 0.116 0.539 0.148 0.502 1 0.5
+        }
+        "Curve Y" {
+         0.031 0.998 0.105 0.576 0.236 0.5 1 0.5
+        }
+        "Curve Mins" -5 20 0
+        "Curve Maxs" 6 30 0
        }
       }
      }
